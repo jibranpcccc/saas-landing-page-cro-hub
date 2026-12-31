@@ -1,5 +1,24 @@
 [
   {
+    "id": "saas-landing-page-cro-design-hub-reddit-25",
+    "title": "r/science Academic Research",
+    "platform": "Reddit",
+    "category": "Science & Innovation",
+    "memberCount": "32,000,000+ members",
+    "description": "Peer-reviewed scientific publications, breakthroughs in computing, physics, neuroscience, and engineering.",
+    "joinUrl": "https://www.reddit.com/r/science/",
+    "tags": [
+      "science",
+      "research",
+      "innovation",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "id": "saas-landing-page-cro-design-hub-reddit-24",
     "title": "r/technology World News",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -568,24 +587,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-14"
-  },
-  {
-    "id": "saas-landing-page-cro-design-hub-reddit-25",
-    "title": "r/science Academic Research",
-    "platform": "Reddit",
-    "category": "Science & Innovation",
-    "memberCount": "32,000,000+ members",
-    "description": "Peer-reviewed scientific publications, breakthroughs in computing, physics, neuroscience, and engineering.",
-    "joinUrl": "https://www.reddit.com/r/science/",
-    "tags": [
-      "science",
-      "research",
-      "innovation",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "saas-landing-page-cro-design-hub-reddit-26",
